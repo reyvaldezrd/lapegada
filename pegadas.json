@@ -1,6 +1,28 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "pegadas": [
+  {
+   "loteria": "Gana Más",
+   "fecha": "2026-12-01",
+   "aciertos": [
+    {
+     "n": "91",
+     "pos": "1ra",
+     "origen": "secreta"
+    }
+   ]
+  },
+  {
+   "loteria": "Florida Tarde",
+   "fecha": "2026-12-01",
+   "aciertos": [
+    {
+     "n": "03",
+     "pos": "1ra",
+     "origen": "diaria"
+    }
+   ]
+  },
   {
    "loteria": "New York Tarde",
    "fecha": "2026-11-30",
@@ -9,28 +31,6 @@
      "n": "84",
      "pos": "3ra",
      "origen": "secreta"
-    }
-   ]
-  },
-  {
-   "loteria": "Florida Tarde",
-   "fecha": "2026-11-30",
-   "aciertos": [
-    {
-     "n": "46",
-     "pos": "2da",
-     "origen": "diaria"
-    }
-   ]
-  },
-  {
-   "loteria": "Gana Más",
-   "fecha": "2026-11-29",
-   "aciertos": [
-    {
-     "n": "60",
-     "pos": "2da",
-     "origen": "diaria"
     }
    ]
   }
