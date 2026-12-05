@@ -1,6 +1,28 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-05",
  "pegadas": [
+  {
+   "loteria": "New York Tarde",
+   "fecha": "2026-12-05",
+   "aciertos": [
+    {
+     "n": "09",
+     "pos": "3ra",
+     "origen": "diaria"
+    }
+   ]
+  },
+  {
+   "loteria": "Gana Más",
+   "fecha": "2026-12-05",
+   "aciertos": [
+    {
+     "n": "28",
+     "pos": "2da",
+     "origen": "secreta"
+    }
+   ]
+  },
   {
    "loteria": "New York Tarde",
    "fecha": "2026-12-02",
@@ -9,28 +31,6 @@
      "n": "21",
      "pos": "2da",
      "origen": "secreta"
-    }
-   ]
-  },
-  {
-   "loteria": "Gana Más",
-   "fecha": "2026-12-02",
-   "aciertos": [
-    {
-     "n": "85",
-     "pos": "1ra",
-     "origen": "diaria"
-    }
-   ]
-  },
-  {
-   "loteria": "Quiniela Real",
-   "fecha": "2026-12-02",
-   "aciertos": [
-    {
-     "n": "26",
-     "pos": "3ra",
-     "origen": "diaria"
     }
    ]
   }
