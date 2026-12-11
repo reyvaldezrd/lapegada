@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "pegadas": [
+  {
+   "loteria": "Florida Tarde",
+   "fecha": "2026-12-11",
+   "aciertos": [
+    {
+     "n": "97",
+     "pos": "1ra",
+     "origen": "secreta"
+    }
+   ]
+  },
   {
    "loteria": "Florida Tarde",
    "fecha": "2026-12-10",
@@ -18,17 +29,6 @@
    "aciertos": [
     {
      "n": "28",
-     "pos": "2da",
-     "origen": "secreta"
-    }
-   ]
-  },
-  {
-   "loteria": "Gana Más",
-   "fecha": "2026-12-06",
-   "aciertos": [
-    {
-     "n": "37",
      "pos": "2da",
      "origen": "secreta"
     }
