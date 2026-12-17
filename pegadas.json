@@ -1,39 +1,34 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-17",
  "pegadas": [
   {
-   "loteria": "Gana Más",
-   "fecha": "2026-12-15",
+   "loteria": "Florida Tarde",
+   "fecha": "2026-12-17",
    "aciertos": [
     {
-     "n": "97",
-     "pos": "2da",
+     "n": "26",
+     "pos": "3ra",
      "origen": "secreta"
-    },
-    {
-     "n": "97",
-     "pos": "2da",
-     "origen": "diaria"
     }
    ]
   },
   {
    "loteria": "Quiniela Real",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "aciertos": [
     {
-     "n": "16",
+     "n": "12",
      "pos": "3ra",
      "origen": "diaria"
     }
    ]
   },
   {
-   "loteria": "Florida Tarde",
-   "fecha": "2026-12-11",
+   "loteria": "Loteka Noche",
+   "fecha": "2026-12-16",
    "aciertos": [
     {
-     "n": "97",
+     "n": "98",
      "pos": "1ra",
      "origen": "secreta"
     }
