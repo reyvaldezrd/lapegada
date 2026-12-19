@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-19",
  "pegadas": [
+  {
+   "loteria": "Gana Más",
+   "fecha": "2026-12-19",
+   "aciertos": [
+    {
+     "n": "10",
+     "pos": "3ra",
+     "origen": "diaria"
+    }
+   ]
+  },
   {
    "loteria": "Florida Tarde",
    "fecha": "2026-12-17",
@@ -20,17 +31,6 @@
      "n": "12",
      "pos": "3ra",
      "origen": "diaria"
-    }
-   ]
-  },
-  {
-   "loteria": "Loteka Noche",
-   "fecha": "2026-12-16",
-   "aciertos": [
-    {
-     "n": "98",
-     "pos": "1ra",
-     "origen": "secreta"
     }
    ]
   }
