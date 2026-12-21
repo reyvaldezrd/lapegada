@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-21",
  "pegadas": [
+  {
+   "loteria": "Gana Más",
+   "fecha": "2026-12-21",
+   "aciertos": [
+    {
+     "n": "76",
+     "pos": "3ra",
+     "origen": "diaria"
+    }
+   ]
+  },
   {
    "loteria": "Gana Más",
    "fecha": "2026-12-19",
@@ -20,17 +31,6 @@
      "n": "26",
      "pos": "3ra",
      "origen": "secreta"
-    }
-   ]
-  },
-  {
-   "loteria": "Quiniela Real",
-   "fecha": "2026-12-17",
-   "aciertos": [
-    {
-     "n": "12",
-     "pos": "3ra",
-     "origen": "diaria"
     }
    ]
   }
