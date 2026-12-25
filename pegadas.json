@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-25",
  "pegadas": [
+  {
+   "loteria": "Florida Tarde",
+   "fecha": "2026-12-25",
+   "aciertos": [
+    {
+     "n": "53",
+     "pos": "1ra",
+     "origen": "diaria"
+    }
+   ]
+  },
   {
    "loteria": "New York Tarde",
    "fecha": "2026-12-23",
@@ -20,17 +31,6 @@
      "n": "02",
      "pos": "2da",
      "origen": "diaria"
-    }
-   ]
-  },
-  {
-   "loteria": "Gana Más",
-   "fecha": "2026-12-22",
-   "aciertos": [
-    {
-     "n": "81",
-     "pos": "3ra",
-     "origen": "secreta"
     }
    ]
   }
