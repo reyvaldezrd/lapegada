@@ -1,38 +1,48 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "pegadas": [
   {
-   "loteria": "Florida Tarde",
-   "fecha": "2026-12-25",
-   "aciertos": [
-    {
-     "n": "53",
-     "pos": "1ra",
-     "origen": "diaria"
-    }
-   ]
-  },
-  {
-   "loteria": "New York Tarde",
-   "fecha": "2026-12-23",
-   "aciertos": [
-    {
-     "n": "04",
-     "pos": "1ra",
-     "origen": "secreta"
-    }
-   ]
-  },
-  {
-   "loteria": "Florida Tarde",
-   "fecha": "2026-12-23",
    "aciertos": [
     {
      "n": "02",
-     "pos": "2da",
-     "origen": "diaria"
+     "origen": "diaria",
+     "pos": "1ra"
+    },
+    {
+     "n": "24",
+     "origen": "secreta",
+     "pos": "3ra"
+    },
+    {
+     "n": "02-24",
+     "origen": "diaria",
+     "pos": "palé"
     }
-   ]
+   ],
+   "fecha": "2026-12-26",
+   "loteria": "Nacional Noche"
+  },
+  {
+   "aciertos": [
+    {
+     "n": "90",
+     "origen": "secreta",
+     "pos": "1ra"
+    }
+   ],
+   "fecha": "2026-12-26",
+   "loteria": "Loteka"
+  },
+  {
+   "aciertos": [
+    {
+     "n": "71",
+     "origen": "secreta",
+     "pos": "1ra"
+    }
+   ],
+   "fecha": "2026-12-26",
+   "loteria": "New York Tarde"
   }
  ]
 }
