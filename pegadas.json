@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-31",
  "pegadas": [
+  {
+   "loteria": "Florida Tarde",
+   "fecha": "2026-12-31",
+   "aciertos": [
+    {
+     "n": "05",
+     "pos": "2da",
+     "origen": "secreta"
+    }
+   ]
+  },
   {
    "loteria": "Florida Tarde",
    "fecha": "2026-12-27",
@@ -37,17 +48,6 @@
    ],
    "fecha": "2026-12-26",
    "loteria": "Nacional Noche"
-  },
-  {
-   "aciertos": [
-    {
-     "n": "90",
-     "origen": "secreta",
-     "pos": "1ra"
-    }
-   ],
-   "fecha": "2026-12-26",
-   "loteria": "Loteka"
   }
  ]
 }
